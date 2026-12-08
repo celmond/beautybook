@@ -1,0 +1,1 @@
+{"id": "/beautybook/", "name": "BeautyBook", "short_name": "BeautyBook", "start_url": "/beautybook/", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#FFFFFF", "icons": [{"src": "/beautybook/push-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
